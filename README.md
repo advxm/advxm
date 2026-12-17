@@ -1,7 +1,3 @@
-<!-- Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Adam%20Isdaouene&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Cloud%20%26%20DevOps%20%E2%80%A2%20Security&descAlignY=58&descSize=16" alt="header" />
-</p>
 
 <p align="center">
   <a href="https://github.com/advxm">
@@ -21,22 +17,13 @@
 
 ```js
 const adam = {
-  role: "Full-Stack Developer",
+  role: "Full-Stack Engineer",
   focus: ["Web & Mobile", "Cloud & DevOps", "Networking", "Security", "ML"],
   currentlyBuilding: ["TeleCloud", "production CI/CD pipelines", "LLM experiments"],
   languages: ["Arabic", "French", "English"],
-  funFact: "I like taking things apart to see how they work — then rebuilding them better.",
+  funFact: "I like taking things apart to see how they work ...then rebuilding them better.",
 };
-```
 
-- 🔭 Building **full-stack apps** with React, Node.js, Spring Boot and Laravel
-- ☁️ Getting deep into **cloud-native**, Docker and **CI/CD pipelines**
-- 🌐 Designing networks — **SD-WAN, HA & remote VPN** labs in GNS3
-- 🛡️ Learning offensive & defensive **security** through simulators and labs
-- 🤖 Playing with **ML & LLMs** — from price prediction to model testing
-- ⚙️ Automating boring stuff with **n8n**
-
----
 
 ## 🛠️ Tech stack
 
@@ -147,15 +134,7 @@ const adam = {
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=advxm&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
 </p>
 
----
 
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=advxm&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies" />
-</p>
-
----
 
 <p align="center">
   <i>“First, solve the problem. Then, write the code.”</i>
