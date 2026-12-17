@@ -23,6 +23,7 @@ const adam = {
   languages: ["Arabic", "French", "English"],
   funFact: "I like taking things apart to see how they work ...then rebuilding them better.",
 };
+```
 
 
 ## 🛠️ Tech stack
