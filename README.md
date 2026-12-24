@@ -68,12 +68,6 @@ const adam = {
 </p>
  
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=advxm&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
-</p>
- 
- 
- 
-<p align="center">
   <i>“First, solve the problem. Then, write the code.”</i>
 </p>
  
